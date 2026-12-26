@@ -15,13 +15,10 @@ herdr = "latest"
 java = "oracle-graalvm-21"
 jq = "latest"
 just = "latest"
-python = "3.14"
+python = { version = "3.14", postinstall = "python -m pip install requests httpx beautifulsoup4 lxml pyyaml pandas pillow" }
 ripgrep = "latest"
 starship = "latest"
 tree-sitter = "latest"
 usage = "latest"
 uv = "latest"
 yt-dlp = { version = "latest", rename_exe = "yt-dlp" }
-
-[settings]
-python.default_packages_file = "~/.config/mise/default-python-packages"
